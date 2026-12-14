@@ -46,6 +46,21 @@ You need:
 
 A note on screenshots and button labels: both hosts redesign their dashboards regularly. The steps below describe what to look for rather than the exact wording, so if a button is called something slightly different, trust the idea over the label.
 
+**A note on Netlify's free plan:** new Netlify accounts get a monthly budget of 300 credits, and every successful production deploy costs 15 of them. That's roughly 20 deploys a month - and with a Git-connected project, every push to `main` is a production deploy. If the credits run out, your sites can be paused until the next month, and since the credits are shared by every project on the account, a busy practice project can take your course assignment offline with it. Failed deploys, deploy previews and branch deploys are free, and so is `netlify deploy` without `--prod`. So:
+
+- Build and test on your own machine first, then push. (That's what this whole lesson is about anyway.)
+- Push in batches rather than after every small fix, or work on a branch and merge to `main` when a feature is done.
+- New projects on these plans may start out private. Check that yours is published, and open the live link in a private window before you hand it in.
+
+If your Netlify account was created before September 2025, you may still be on an older plan without credits. Either way, the habits above are good ones. Netlify's [credit-based plans](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/) page has the details, and like everything else here, the numbers may change.
+
+<details>
+<summary>Rabbit hole: why does this matter most near a deadline?</summary>
+
+Deadline week is when people push most often - fix, push, check, fix, push. Run out of credits the night before submission, and the site may still be offline when it's marked. If that happens, GitHub Pages and Vercel's Hobby plan don't use Netlify credits, so either can be a fallback. Just remember the `base` path issue on GitHub Pages from the section above.
+
+</details>
+
 ---
 
 ## Project 1: Pokedex in plain JS
